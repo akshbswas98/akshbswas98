@@ -1,79 +1,28 @@
-<br clear="both">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akshbswas98"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=akshbswas98&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64808720%3Fu%3Da2d1bce35a0816706e570e9f98308319c389afb4%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=akshbswas98&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64808720%3Fu%3Da2d1bce35a0816706e570e9f98308319c389afb4%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Akash Biswas's projects" />
+</picture></a>
 
-<h3 align="left">Hi 👋! My name is  Akash Biswas and I'm a  Backend Engineer working in professional projects and keen to keep learning more Each day.</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=akshbswas98&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=akshbswas98&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-###
+<a href="https://github.com/akshbswas98">GitHub</a>
 
-<br clear="both">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=akshbswas98&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=akshbswas98&mode=dark&v=2026-11-11" width="100%" alt="About Akash Biswas: doesn't everything mimic nature?" />
+</picture>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshbswas98&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=akshbswas98&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+### Up close
 
-###
+<a href="https://github.com/akshbswas98/RustLearning"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=0&r=RustLearning&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=0&r=RustLearning&mode=dark&v=2026-11-11" width="49%" alt="RustLearning: " /></picture></a> <a href="https://github.com/akshbswas98/space-jam-26"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=1&r=space-jam-26&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=1&r=space-jam-26&mode=dark&v=2026-11-11" width="49%" alt="space-jam-26: Operation Agni Veer — ISRO PSLV-inspired 3D space shooter and launch simulation made with Godot 4.7 &amp; Jolt Physics" /></picture></a>
+<a href="https://github.com/akshbswas98/Agni-Veil"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=2&r=Agni-Veil&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=2&r=Agni-Veil&mode=dark&v=2026-11-11" width="49%" alt="Agni-Veil: Repository for https://replit.com/@akshbswas98/Agni-VeilDa-Xiao-Gui-Lu" /></picture></a> <a href="https://github.com/akshbswas98/mslearn-genaiops-automated-evaluation-cloud-eval"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=3&r=mslearn-genaiops-automated-evaluation-cloud-eval&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshbswas98&i=3&r=mslearn-genaiops-automated-evaluation-cloud-eval&mode=dark&v=2026-11-11" width="49%" alt="mslearn-genaiops-automated-evaluation-cloud-eval: " /></picture></a>
 
-<img align="right" height="150" src="https://pixabay.com/gifs/get/gf69ddafc38464a32f611f65f32aa8cf5c2637da0c594e2c65e1f6a10c3a1551095ec9224d3fc9b0ed1e4ffa306f9f01cb9be096ab791f550616b8ad4f8c924cf2a9f5c271242ce329f55ce5bb117ef12_128.gif"  />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=akshbswas98&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=akshbswas98&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="30" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="30" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="30" alt="prometheus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" height="30" alt="svelte logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.youtube.com/channel/UClXoHnhs5vi9mbBFmQSwZug" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://discord.com/channels/akshbsws13" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="mailto:biswa.akash.ab@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/akashbiswas13/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<img src="https://raw.githubusercontent.com/akshbswas98/akshbswas98/output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/akshbswas98/count.svg?"  />
-</div>
-
-###
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akshbswas98">GitSkins</a></sub>
